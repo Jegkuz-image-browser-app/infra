@@ -44,6 +44,18 @@ services:
     volumes:
       - minio_data:/data
 
+  auth-service:
+    environment:
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY}
+
+  user-service:
+    environment:
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY}
+
+  post-service:
+    environment:
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY}
+
 volumes:
   postgres_data:
   mongodb_data:
